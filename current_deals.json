@@ -1,8 +1,8 @@
 {
  "ok": true,
- "generated": "2026-11-29T17:31:13+00:00",
+ "generated": "2026-11-29T23:49:51+00:00",
  "threshold": 0.12,
- "listings_checked": 90,
+ "listings_checked": 92,
  "deals": [
   {
    "retailer": "Amazon",
@@ -23,20 +23,20 @@
    "seller_info": "Amazon.com",
    "verified": true,
    "link": "https://www.amazon.com/dp/B0BL7316GD",
-   "timestamp": "2026-11-29T17:30:28+00:00",
+   "timestamp": "2026-11-29T23:49:11+00:00",
    "verify_price": 21.98,
    "sns_price": 20.88
   },
   {
    "retailer": "Amazon",
-   "asin": "B0CGMF4B74",
-   "title": "Monster Energy Ultra Variety Pack, PKZSD, Sugar Free Energy Drink, 16 Ounce (Pack of 15)",
-   "price": 24.97,
-   "fl_oz": 240.0,
+   "asin": "B0CVNNHCN4",
+   "title": "Monster Energy Drink Original, Green & Zero Ultra Variety Pack, 30 Cans (15 of Each Flavor, 16oz Cans)",
+   "price": 53.19,
+   "fl_oz": 480.0,
    "fl_oz_source": "title+variant",
    "fl_oz_estimated": false,
-   "price_per_oz": 0.104,
-   "amazon_unit_price": 0.1,
+   "price_per_oz": 0.1108,
+   "amazon_unit_price": null,
    "unit_price_mismatch": false,
    "offer_type": "featured",
    "other_offer_price": null,
@@ -45,14 +45,13 @@
    "sponsored": false,
    "seller_info": "Amazon.com",
    "verified": true,
-   "link": "https://www.amazon.com/dp/B0CGMF4B74",
-   "timestamp": "2026-11-29T17:30:28+00:00",
-   "verify_price": 24.97,
-   "sns_price": 23.72
+   "link": "https://www.amazon.com/dp/B0CVNNHCN4",
+   "timestamp": "2026-11-29T23:49:31+00:00",
+   "verify_price": 53.19,
+   "sns_price": null
   }
  ],
  "new_deal_asins": [
-  "B0BL7316GD",
-  "B0CGMF4B74"
+  "B0CVNNHCN4"
  ]
 }
