@@ -1,8 +1,8 @@
 {
  "ok": true,
- "generated": "2026-12-02T06:40:56+00:00",
+ "generated": "2026-12-03T11:05:02+00:00",
  "threshold": 0.12,
- "listings_checked": 95,
+ "listings_checked": 98,
  "deals": [
   {
    "retailer": "Amazon",
@@ -23,7 +23,7 @@
    "seller_info": "Amazon.com",
    "verified": true,
    "link": "https://www.amazon.com/dp/B0CGMF1J8Z",
-   "timestamp": "2026-12-02T06:39:50+00:00",
+   "timestamp": "2026-12-03T11:04:09+00:00",
    "verify_price": 24.19,
    "sns_price": 22.98
   },
@@ -46,14 +46,14 @@
    "seller_info": "Amazon.com",
    "verified": true,
    "link": "https://www.amazon.com/dp/B0CGMF4B74",
-   "timestamp": "2026-12-02T06:39:50+00:00",
+   "timestamp": "2026-12-03T11:04:09+00:00",
    "verify_price": 24.97,
    "sns_price": 23.72
   },
   {
    "retailer": "Amazon",
-   "asin": "B0BL6X54YR",
-   "title": "Monster Energy Ultra Watermelon, Sugar Free Energy Drink, 16 Ounce (Pack of 15)",
+   "asin": "B0BL6SXDL4",
+   "title": "Monster Energy Juice Pipeline Punch, Energy Drink, 16 Ounce (Energy + Juice, Pack of 15)",
    "price": 25.97,
    "fl_oz": 240.0,
    "fl_oz_source": "title+variant",
@@ -68,38 +68,13 @@
    "sponsored": false,
    "seller_info": "Amazon.com",
    "verified": true,
-   "link": "https://www.amazon.com/dp/B0BL6X54YR",
-   "timestamp": "2026-12-02T06:39:50+00:00",
+   "link": "https://www.amazon.com/dp/B0BL6SXDL4",
+   "timestamp": "2026-12-03T11:04:09+00:00",
    "verify_price": 25.97,
    "sns_price": 24.67
-  },
-  {
-   "retailer": "Amazon",
-   "asin": "B0G5BDLM18",
-   "title": "Monster Energy Lando Norris, Sugar Free Energy Drink, 16 Ounce (Pack of 15)",
-   "price": 28.48,
-   "fl_oz": 240.0,
-   "fl_oz_source": "title",
-   "fl_oz_estimated": false,
-   "price_per_oz": 0.1187,
-   "amazon_unit_price": 0.12,
-   "unit_price_mismatch": false,
-   "offer_type": "featured",
-   "other_offer_price": null,
-   "other_offer_count": null,
-   "availability": "In Stock",
-   "sponsored": false,
-   "seller_info": "Amazon.com",
-   "verified": true,
-   "link": "https://www.amazon.com/dp/B0G5BDLM18",
-   "timestamp": "2026-12-02T06:39:50+00:00",
-   "verify_price": 28.48,
-   "sns_price": 27.06
   }
  ],
  "new_deal_asins": [
-  "B0CGMF4B74",
-  "B0BL6X54YR",
-  "B0G5BDLM18"
+  "B0BL6SXDL4"
  ]
 }
