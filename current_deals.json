@@ -1,32 +1,8 @@
 {
  "ok": true,
- "generated": "2026-12-06T17:43:53+00:00",
+ "generated": "2026-12-07T00:00:21+00:00",
  "threshold": 0.12,
- "listings_checked": 98,
- "deals": [
-  {
-   "retailer": "Amazon",
-   "asin": "B0CGMF4B74",
-   "title": "Monster Energy Ultra Variety Pack, PKZSD, Sugar Free Energy Drink, 16 Ounce (Pack of 15)",
-   "price": 24.97,
-   "fl_oz": 240.0,
-   "fl_oz_source": "title+variant",
-   "fl_oz_estimated": false,
-   "price_per_oz": 0.104,
-   "amazon_unit_price": 0.1,
-   "unit_price_mismatch": false,
-   "offer_type": "featured",
-   "other_offer_price": null,
-   "other_offer_count": null,
-   "availability": "In Stock",
-   "sponsored": false,
-   "seller_info": "Amazon.com",
-   "verified": true,
-   "link": "https://www.amazon.com/dp/B0CGMF4B74",
-   "timestamp": "2026-12-06T17:43:22+00:00",
-   "verify_price": 24.97,
-   "sns_price": 23.72
-  }
- ],
+ "listings_checked": 93,
+ "deals": [],
  "new_deal_asins": []
 }
