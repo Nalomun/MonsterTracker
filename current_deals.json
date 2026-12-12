@@ -1,8 +1,34 @@
 {
  "ok": true,
- "generated": "2026-12-11T02:25:33+00:00",
+ "generated": "2026-12-12T02:17:52+00:00",
  "threshold": 0.12,
- "listings_checked": 92,
- "deals": [],
- "new_deal_asins": []
+ "listings_checked": 91,
+ "deals": [
+  {
+   "retailer": "Amazon",
+   "asin": "B00A2G0FRK",
+   "title": "Monster Lo Carb Energy Drink - 24/16 Ounce (16 Fl Oz (Pack of 24))",
+   "price": 44.0,
+   "fl_oz": 384.0,
+   "fl_oz_source": "title+variant",
+   "fl_oz_estimated": false,
+   "price_per_oz": 0.1146,
+   "amazon_unit_price": null,
+   "unit_price_mismatch": false,
+   "offer_type": "third_party",
+   "other_offer_price": 44.0,
+   "other_offer_count": 5,
+   "availability": "No featured offer (see all buying options)",
+   "sponsored": false,
+   "seller_info": "Third-party (5 offers, lowest)",
+   "verified": true,
+   "link": "https://www.amazon.com/dp/B00A2G0FRK",
+   "timestamp": "2026-12-12T02:17:41+00:00",
+   "verify_price": null,
+   "sns_price": null
+  }
+ ],
+ "new_deal_asins": [
+  "B00A2G0FRK"
+ ]
 }
