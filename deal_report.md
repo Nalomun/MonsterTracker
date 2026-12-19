@@ -1,29 +1,16 @@
 # Monster Energy Deal Report
 
-**Generated:** 2026-12-18 21:43 UTC  
+**Generated:** 2026-12-19 14:55 UTC  
 **Threshold:** $0.120/fl oz  
-**Listings priced:** 91
+**Listings priced:** 2
 
-## 2 deal(s) at or below $0.12/fl oz
-
-| $/fl oz | Price | Size | Product | Seller | Notes |
-|---|---|---|---|---|---|
-| **$0.1197** | $22.99 | 192 oz | [Monster Energy Drink, Green, Original, 16 Ounce (Pack of 12)](https://www.amazon.com/dp/B08M9NXMVS) | Amazon.com |  |
-| **$0.1197** | $22.99 | 192 oz | [Monster Energy Zero Ultra, Sugar Free Energy Drink, 16 Ounce (Pack of ](https://www.amazon.com/dp/B08M9X9XN5) | Amazon.com |  |
+## No deals at or below $0.12/fl oz
 
 ## Best current prices
 
 | $/fl oz | Price | Size | Product | Offer |
 |---|---|---|---|---|
-| $0.1197 | $22.99 | 192 oz | [Monster Energy Drink, Green, Original, 16 Ounce (Pack of 12)](https://www.amazon.com/dp/B08M9NXMVS) | featured |
-| $0.1197 | $22.99 | 192 oz | [Monster Energy Zero Ultra, Sugar Free Energy Drink, 16 Ounce (Pack of ](https://www.amazon.com/dp/B08M9X9XN5) | featured |
-| $0.1245 | $29.89 | 240 oz | [Monster Energy Zero Ultra, Sugar Free Energy Drink, 16 Ounce (Pack of ](https://www.amazon.com/dp/B0BL7316GD) | featured |
-| $0.1249 | $23.99 | 192 oz | [Monster Energy, Lo-Carb Monster, Low Carb Energy Drink, 16 Ounce, 12 P](https://www.amazon.com/dp/B08M9NWRGG) | featured |
-| $0.1273 | $61.10 | 480 oz | [Monster Energy Drink Original, Green & Zero Ultra Variety Pack, 30 Can](https://www.amazon.com/dp/B0CVNNHCN4) | featured |
-| $0.1286 | $29.89 | 232 oz | [Monster Rehab Tea + Lemonade + Energy, Energy Drink 15.5 Ounce (Energy](https://www.amazon.com/dp/B0BL756S36) | featured |
-| $0.1300 | $31.21 | 240 oz | [Monster Energy, Original, Energy Drink, 15 Pack - 16 Fl Oz](https://www.amazon.com/dp/B0BJX5VNVF) | featured |
-| $0.1300 | $31.21 | 240 oz | [Monster Energy, Lo-Carb Monster, Low Carb Energy Drink, 16 Ounce (Pack](https://www.amazon.com/dp/B0BL75738K) | featured |
-| $0.1300 | $31.21 | 240 oz | [Monster Energy Zero Sugar, Sugar Free Energy Drink, 15 Pack - 16 Fl Oz](https://www.amazon.com/dp/B0BL6X167P) | featured |
-| $0.1300 | $62.42 | 480 oz | [Monster Energy Zero Sugar, Green, Original, 16oz (Pack of 15) + Monste](https://www.amazon.com/dp/B0CVQVG5RF) | featured |
+| $0.2167 | $52.01 | 240 oz | [Monster Energy Juice Rio Punch, Energy Drink, 16 Ounce (Energy + Juice](https://www.amazon.com/dp/B0CRGNLS8Y) | featured |
+| $0.3156 | $80.80 | 256 oz | [Monster Energy Drink Zero Ultra Variety - Paradise, Violet, Sunrise, R](https://www.amazon.com/dp/B084D5C6YJ) | featured |
 
 (?) = Amazon's own unit price disagrees with the pack size parsed from the title. (est.) = size estimated from Amazon's rounded unit price.
