@@ -1,8 +1,58 @@
 {
  "ok": true,
- "generated": "2026-12-23T16:24:00+00:00",
+ "generated": "2026-12-23T22:42:44+00:00",
  "threshold": 0.12,
- "listings_checked": 94,
- "deals": [],
- "new_deal_asins": []
+ "listings_checked": 92,
+ "deals": [
+  {
+   "retailer": "Amazon",
+   "asin": "B08M9X9XN5",
+   "title": "Monster Energy Zero Ultra, Sugar Free Energy Drink, 16 Ounce (Pack of 12)",
+   "price": 22.99,
+   "fl_oz": 192.0,
+   "fl_oz_source": "title+variant",
+   "fl_oz_estimated": false,
+   "price_per_oz": 0.1197,
+   "amazon_unit_price": 0.12,
+   "unit_price_mismatch": false,
+   "offer_type": "featured",
+   "other_offer_price": null,
+   "other_offer_count": null,
+   "availability": "Only 5 left in stock - order soon.",
+   "sponsored": false,
+   "seller_info": "Amazon.com",
+   "verified": true,
+   "link": "https://www.amazon.com/dp/B08M9X9XN5",
+   "timestamp": "2026-12-23T22:41:49+00:00",
+   "verify_price": 22.99,
+   "sns_price": null
+  },
+  {
+   "retailer": "Amazon",
+   "asin": "B08M9NXMVS",
+   "title": "Monster Energy Drink, Green, Original, 16 Ounce (Pack of 12)",
+   "price": 22.99,
+   "fl_oz": 192.0,
+   "fl_oz_source": "title",
+   "fl_oz_estimated": false,
+   "price_per_oz": 0.1197,
+   "amazon_unit_price": null,
+   "unit_price_mismatch": false,
+   "offer_type": "featured",
+   "other_offer_price": 35.3,
+   "other_offer_count": 7,
+   "availability": "Temporarily out of stock. High demand product. We are working hard to be back in stock as soon as possible. Place your order and we\u2019ll email you when we have an estimated delivery date. You won\u2019t be charged until the item ships.",
+   "sponsored": false,
+   "seller_info": "Amazon.com",
+   "verified": true,
+   "link": "https://www.amazon.com/dp/B08M9NXMVS",
+   "timestamp": "2026-12-23T22:41:49+00:00",
+   "verify_price": 22.99,
+   "sns_price": null
+  }
+ ],
+ "new_deal_asins": [
+  "B08M9X9XN5",
+  "B08M9NXMVS"
+ ]
 }
