@@ -1,8 +1,8 @@
 # Monster Energy Deal Report
 
-**Generated:** 2026-12-25 22:37 UTC  
+**Generated:** 2026-12-26 15:35 UTC  
 **Threshold:** $0.120/fl oz  
-**Listings priced:** 92
+**Listings priced:** 93
 
 ## No deals at or below $0.12/fl oz
 
