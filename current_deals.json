@@ -1,8 +1,8 @@
 {
  "ok": true,
- "generated": "2026-12-29T17:01:28+00:00",
+ "generated": "2026-12-29T23:16:41+00:00",
  "threshold": 0.12,
- "listings_checked": 92,
+ "listings_checked": 82,
  "deals": [
   {
    "retailer": "Amazon",
@@ -23,7 +23,7 @@
    "seller_info": "Amazon.com",
    "verified": true,
    "link": "https://www.amazon.com/dp/B0BJX5VNVF",
-   "timestamp": "2026-12-29T17:00:32+00:00",
+   "timestamp": "2026-12-29T23:15:45+00:00",
    "verify_price": 28.11,
    "sns_price": 26.7
   },
@@ -46,7 +46,7 @@
    "seller_info": "Amazon.com",
    "verified": true,
    "link": "https://www.amazon.com/dp/B0CVNNHCN4",
-   "timestamp": "2026-12-29T17:00:54+00:00",
+   "timestamp": "2026-12-29T23:16:07+00:00",
    "verify_price": 56.22,
    "sns_price": null
   }
