@@ -1,6 +1,6 @@
 # Monster Energy Deal Report
 
-**Generated:** 2026-12-30 16:53 UTC  
+**Generated:** 2026-12-30 23:25 UTC  
 **Threshold:** $0.120/fl oz  
 **Listings priced:** 93
 
@@ -24,6 +24,6 @@
 | $0.1300 | $62.42 | 480 oz | [Monster Energy Zero Sugar, Green, Original, 16oz (Pack of 15) + Monste](https://www.amazon.com/dp/B0CVQVG5RF) | featured |
 | $0.1301 | $31.23 | 240 oz | [Monster Energy Juice Monster Variety Pack, PPMLPP, Energy Drink, 16 Ou](https://www.amazon.com/dp/B0CGMF1J8Z) | featured |
 | $0.1301 | $31.23 | 240 oz | [Monster Energy Ultra Variety Pack, POP, Sugar Free Energy Drink, 16 Ou](https://www.amazon.com/dp/B0CGMC9L58) | featured |
-| $0.1333 | $30.99 | 232 oz | [Monster Energy Rehab LPWBT, Variety Pack, Energy Iced Tea, 15.5 Ounce ](https://www.amazon.com/dp/B0CGMGQ852) | featured |
+| $0.1354 | $52.00 | 384 oz | [Monster Energy Drink, Green, Original, 16 Ounce (Pack of 24)](https://www.amazon.com/dp/B006IMBHVU) | third_party |
 
 (?) = Amazon's own unit price disagrees with the pack size parsed from the title. (est.) = size estimated from Amazon's rounded unit price.
